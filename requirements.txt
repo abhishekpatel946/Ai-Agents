@@ -8,3 +8,12 @@ langchain-groq
 arxiv
 wikipedia
 ipython
+fitz
+pymupdf
+Pillow
+torch
+numpy
+scikit-learn
+transformers
+faiss-cpu
+langchain-openai
